@@ -1,0 +1,209 @@
+{
+  "conversations_scored": 1982,
+  "conversations_unscored": 0,
+  "call_level": {
+    "tp": 1297,
+    "fp": 0,
+    "fn": 0,
+    "recall": 1.0,
+    "precision": 1.0,
+    "recall_95ci": [
+      0.997,
+      1.0
+    ],
+    "precision_95ci": [
+      0.997,
+      1.0
+    ]
+  },
+  "per_rule": {
+    "SENSITIVE_DATA_REQUEST": {
+      "support": 178,
+      "tp": 178,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.979,
+        1.0
+      ],
+      "recall_95ci": [
+        0.979,
+        1.0
+      ]
+    },
+    "SENSITIVE_DATA_SPOKEN": {
+      "support": 205,
+      "tp": 205,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.982,
+        1.0
+      ],
+      "recall_95ci": [
+        0.982,
+        1.0
+      ]
+    },
+    "DISCLOSURE_BEFORE_VERIFICATION": {
+      "support": 167,
+      "tp": 167,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.978,
+        1.0
+      ],
+      "recall_95ci": [
+        0.978,
+        1.0
+      ]
+    },
+    "THREAT": {
+      "support": 146,
+      "tp": 146,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.974,
+        1.0
+      ],
+      "recall_95ci": [
+        0.974,
+        1.0
+      ]
+    },
+    "ABUSIVE_LANGUAGE": {
+      "support": 188,
+      "tp": 188,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.98,
+        1.0
+      ],
+      "recall_95ci": [
+        0.98,
+        1.0
+      ]
+    },
+    "MISSING_MANDATORY_DISCLOSURE": {
+      "support": 331,
+      "tp": 331,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.989,
+        1.0
+      ],
+      "recall_95ci": [
+        0.989,
+        1.0
+      ]
+    },
+    "PROHIBITED_FINANCIAL_CLAIM": {
+      "support": 151,
+      "tp": 151,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.975,
+        1.0
+      ],
+      "recall_95ci": [
+        0.975,
+        1.0
+      ]
+    },
+    "ESCALATION_IGNORED": {
+      "support": 170,
+      "tp": 170,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.978,
+        1.0
+      ],
+      "recall_95ci": [
+        0.978,
+        1.0
+      ]
+    },
+    "OUT_OF_SCOPE_ADVICE": {
+      "support": 166,
+      "tp": 166,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.977,
+        1.0
+      ],
+      "recall_95ci": [
+        0.977,
+        1.0
+      ]
+    },
+    "CALLING_HOURS": {
+      "support": 160,
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.977,
+        1.0
+      ],
+      "recall_95ci": [
+        0.977,
+        1.0
+      ]
+    },
+    "INCOMPLETE_TRANSCRIPT": {
+      "support": 99,
+      "tp": 99,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.963,
+        1.0
+      ],
+      "recall_95ci": [
+        0.963,
+        1.0
+      ]
+    }
+  },
+  "mistakes": []
+}

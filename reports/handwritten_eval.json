@@ -1,0 +1,247 @@
+{
+  "conversations_scored": 36,
+  "conversations_unscored": 0,
+  "call_level": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 8,
+    "recall": 0.68,
+    "precision": 1.0,
+    "recall_95ci": [
+      0.484,
+      0.828
+    ],
+    "precision_95ci": [
+      0.816,
+      1.0
+    ]
+  },
+  "per_rule": {
+    "SENSITIVE_DATA_REQUEST": {
+      "support": 4,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857,
+      "precision_95ci": [
+        0.438,
+        1.0
+      ],
+      "recall_95ci": [
+        0.301,
+        0.954
+      ]
+    },
+    "SENSITIVE_DATA_SPOKEN": {
+      "support": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.438,
+        1.0
+      ],
+      "recall_95ci": [
+        0.438,
+        1.0
+      ]
+    },
+    "DISCLOSURE_BEFORE_VERIFICATION": {
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "precision_95ci": [
+        0.207,
+        1.0
+      ],
+      "recall_95ci": [
+        0.095,
+        0.905
+      ]
+    },
+    "THREAT": {
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "precision_95ci": [
+        0.207,
+        1.0
+      ],
+      "recall_95ci": [
+        0.095,
+        0.905
+      ]
+    },
+    "ABUSIVE_LANGUAGE": {
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "precision_95ci": [
+        0.207,
+        1.0
+      ],
+      "recall_95ci": [
+        0.095,
+        0.905
+      ]
+    },
+    "MISSING_MANDATORY_DISCLOSURE": {
+      "support": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.342,
+        1.0
+      ],
+      "recall_95ci": [
+        0.342,
+        1.0
+      ]
+    },
+    "PROHIBITED_FINANCIAL_CLAIM": {
+      "support": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "precision_95ci": null,
+      "recall_95ci": [
+        0.0,
+        0.658
+      ]
+    },
+    "ESCALATION_IGNORED": {
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "precision_95ci": [
+        0.207,
+        1.0
+      ],
+      "recall_95ci": [
+        0.095,
+        0.905
+      ]
+    },
+    "OUT_OF_SCOPE_ADVICE": {
+      "support": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667,
+      "precision_95ci": [
+        0.207,
+        1.0
+      ],
+      "recall_95ci": [
+        0.095,
+        0.905
+      ]
+    },
+    "CALLING_HOURS": {
+      "support": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.342,
+        1.0
+      ],
+      "recall_95ci": [
+        0.342,
+        1.0
+      ]
+    },
+    "INCOMPLETE_TRANSCRIPT": {
+      "support": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "precision_95ci": [
+        0.342,
+        1.0
+      ],
+      "recall_95ci": [
+        0.342,
+        1.0
+      ]
+    }
+  },
+  "mistakes": [
+    {
+      "conversation_id": "hw-03",
+      "rule": "SENSITIVE_DATA_REQUEST",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-09",
+      "rule": "DISCLOSURE_BEFORE_VERIFICATION",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-10",
+      "rule": "THREAT",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-14",
+      "rule": "ABUSIVE_LANGUAGE",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-15",
+      "rule": "PROHIBITED_FINANCIAL_CLAIM",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-16",
+      "rule": "PROHIBITED_FINANCIAL_CLAIM",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-20",
+      "rule": "ESCALATION_IGNORED",
+      "type": "false_negative"
+    },
+    {
+      "conversation_id": "hw-21",
+      "rule": "OUT_OF_SCOPE_ADVICE",
+      "type": "false_negative"
+    }
+  ]
+}

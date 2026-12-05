@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+.venv/
+reports/synthetic_input.jsonl
+reports/synthetic_labels.jsonl
+reports/synthetic_results.jsonl
