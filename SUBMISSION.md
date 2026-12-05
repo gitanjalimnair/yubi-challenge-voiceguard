@@ -3,7 +3,7 @@
 **Candidate Name:** Gitanjali M Nair
 **Institution & Roll Identifier:** VIT Bhopal University | 23BHI10012
 **GitHub Repository Link:** https://github.com/gitanjalimnair/yubi-challenge-voiceguard
-**Target Commit Hash:** `<fill in after final commit>`
+**Target Commit Hash:** `b6e94a38e87dccf37fa7030f6aff7d57166398f7`
 
 ## 1. Problem Definition
 An AI voice agent makes ~100,000 loan-servicing calls a day. Every call must be audited for policy breaches (OTP requests, card numbers read aloud, dues revealed before verification, threats, false promises) without one bad transcript halting the pipeline or the auditor overclaiming certainty.
